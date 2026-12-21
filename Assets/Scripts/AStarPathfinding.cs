@@ -303,7 +303,7 @@ public class AStarPathFinding : MonoBehaviour
 
             if (!Visited.Contains(MapGrid[EndCoord.x, EndCoord.y]))
             {
-                // Jos tutkittavia ruutuja ei enää ole, reittiä ei löytynyt.
+                // Jos tutkittavia ruutuja ei enää ole, reittiä ei löytynyt..
                 if (Queue.Count == 0)
                 {
                     Debug.Log("Reittia ei loytynyt.");
